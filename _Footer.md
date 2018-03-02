@@ -1,15 +1,15 @@
+<!DOCTYPE html>
 <html>
-
 <body>
-
-<h1>This is heading 1</h1>
-<h2>This is heading 2</h2>
-<h3>This is heading 3</h3>
-<h4>This is heading 4</h4>
-<h5>This is heading 5</h5>
-<h6>This is heading 6</h6>
-
-
-
+	<body bgcolor="beige">
+    <h1>我的第一个标题</h1>
+    <p>請看我的背景。</p>
+	<a href="http://tw.youtube.com">
+<img src="https://vignette.wikia.nocookie.net/evchk/images/f/f1/New-youtube-logo-840x402.jpg/revision/latest?cb=20170920152634" width="300" height="120" />
+</a>
+<a href="https://www.youtube.com/watch?v=Pkv0VOO-BFo">
+<img src="https://vignette.wikia.nocookie.net/evchk/images/f/f1/New-youtube-logo-840x402.jpg/revision/latest?cb=20170920152634" width="300" height="120" />
+</a>
 </body>
 </html>
+
