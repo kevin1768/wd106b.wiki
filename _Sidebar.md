@@ -1,3 +1,3 @@
-* [HINL] (html)
-* [CSS] (css)
-* [javaScript] (javascript)
+* [HINL](html)
+* [CSS](css)
+* [javaScript](javascript)
